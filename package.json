@@ -112,7 +112,7 @@
     "jotai": "^2.10.3",
     "koa": "^2.14.2",
     "koa-proxies": "^0.12.3",
-    "langchain": "^0.3.2",
+    "langchain": "^0.3.37",
     "lucide-react": "^0.462.0",
     "luxon": "^3.5.0",
     "next-i18next": "^13.2.2",
